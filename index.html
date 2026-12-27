@@ -526,7 +526,145 @@
     </div>
   </div>
 
-  <!-- Second Blue Strip -->
+ <!-- GS DIGITAL Animated Logo -->
+<a href="#" class="gs-logo-container" id="gsLogo">
+  <div class="gs-icon-box">
+    <svg xmlns="http://w3.org" viewBox="0 0 60 60" width="44" height="44" overflow="visible">
+      <defs>
+        <linearGradient id="gsGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#38BDF8" />
+          <stop offset="50%" stop-color="#6366F1" />
+          <stop offset="100%" stop-color="#9333EA" />
+        </linearGradient>
+        <linearGradient id="gsGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#60A5FA" />
+          <stop offset="100%" stop-color="#C084FC" />
+        </linearGradient>
+      </defs>
+
+      <!-- मुख्य केंद्र (GS अक्षर) -->
+      <g class="gs-piece gs-core">
+        <rect x="10" y="10" width="40" height="40" rx="11" fill="url(#gsGrad1)" />
+        <text x="30" y="37" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="0.5">GS</text>
+      </g>
+
+      <!-- चारों तरफ बिखरने और घूमने वाले डिजिटल टुकड़े -->
+      <rect class="gs-piece p1" x="2" y="4" width="11" height="11" rx="3" fill="#38BDF8" />
+      <rect class="gs-piece p2" x="47" y="4" width="10" height="10" rx="2.5" fill="#A855F7" />
+      <rect class="gs-piece p3" x="3" y="45" width="10" height="10" rx="2.5" fill="#6366F1" />
+      <rect class="gs-piece p4" x="46" y="44" width="12" height="12" rx="3" fill="url(#gsGrad2)" />
+      <circle class="gs-piece p5" cx="30" cy="2" r="3.5" fill="#38BDF8" />
+      <circle class="gs-piece p6" cx="30" cy="58" r="3.5" fill="#9333EA" />
+    </svg>
+  </div>
+
+  <div class="gs-text-box">
+    <span class="gs-title">GS <span class="gs-blue">DIGITAL</span></span>
+    <span class="gs-sub">DGL SOLUTIONS</span>
+  </div>
+</a>
+
+<style>
+  .gs-logo-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .gs-icon-box {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .gs-piece {
+    transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
+    transform-origin: 30px 30px;
+  }
+
+  /* बिखरने और घूमने वाला एनिमेशन */
+  .gs-logo-container.animate .gs-core {
+    transform: rotate(360deg) scale(0.88);
+  }
+  .gs-logo-container.animate .p1 {
+    transform: translate(-12px, -12px) rotate(-140deg) scale(0.75);
+    opacity: 0.7;
+  }
+  .gs-logo-container.animate .p2 {
+    transform: translate(12px, -12px) rotate(140deg) scale(0.75);
+    opacity: 0.7;
+  }
+  .gs-logo-container.animate .p3 {
+    transform: translate(-12px, 12px) rotate(140deg) scale(0.75);
+    opacity: 0.7;
+  }
+  .gs-logo-container.animate .p4 {
+    transform: translate(12px, 12px) rotate(-140deg) scale(0.75);
+    opacity: 0.7;
+  }
+  .gs-logo-container.animate .p5 {
+    transform: translateY(-10px) scale(0.6);
+    opacity: 0.5;
+  }
+  .gs-logo-container.animate .p6 {
+    transform: translateY(10px) scale(0.6);
+    opacity: 0.5;
+  }
+
+  .gs-text-box {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+
+  .gs-title {
+    font-family: 'Arial Narrow', 'Roboto Condensed', 'Segoe UI', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    color: #111827;
+    letter-spacing: 0.5px;
+  }
+
+  .gs-blue {
+    color: #2563EB;
+  }
+
+  .gs-sub {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #4B5563;
+    letter-spacing: 2.6px;
+    margin-top: 2px;
+  }
+</style>
+
+<script>
+  const gsLogo = document.getElementById('gsLogo');
+
+  function runGsAnimation() {
+    if (!gsLogo) return;
+    gsLogo.classList.add('animate');
+    setTimeout(() => {
+      gsLogo.classList.remove('animate');
+    }, 750);
+  }
+
+  // पेज खुलते ही चलेगा और हर 3.5 सेकंड में अपने आप घूमेगा व बिखरेगा
+  window.addEventListener('load', () => setTimeout(runGsAnimation, 500));
+  setInterval(runGsAnimation, 3500);
+
+  // टच या माउस ले जाने पर भी चलेगा
+  gsLogo.addEventListener('mouseenter', runGsAnimation);
+  gsLogo.addEventListener('click', runGsAnimation);
+</script>
+ <!-- Second Blue Strip -->
   <div class="gs-marquee second">
     <div class="gs-marquee-track">
       <div class="gs-marquee-content">
