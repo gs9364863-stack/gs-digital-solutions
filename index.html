@@ -588,7 +588,7 @@
     transform-origin: 30px 30px;
   }
 
-  /* बिखरने और घूमने वाला एनिमेशन */
+  /
   .gs-logo-container.animate .gs-core {
     transform: rotate(360deg) scale(0.88);
   }
@@ -656,11 +656,11 @@
     }, 750);
   }
 
-  // पेज खुलते ही चलेगा और हर 3.5 सेकंड में अपने आप घूमेगा व बिखरेगा
+  //
   window.addEventListener('load', () => setTimeout(runGsAnimation, 500));
   setInterval(runGsAnimation, 3500);
 
-  // टच या माउस ले जाने पर भी चलेगा
+  //
   gsLogo.addEventListener('mouseenter', runGsAnimation);
   gsLogo.addEventListener('click', runGsAnimation);
 </script>
