@@ -415,5 +415,138 @@
         </a>
     </div>
 
+<style>
+.gs-marquee-section {
+  width: 100%;
+  overflow: hidden;
+  padding: 25px 0;
+  background: #fff;
+}
+
+.gs-marquee {
+  width: 110%;
+  margin-left: -5%;
+  overflow: hidden;
+  padding: 17px 0;
+  background: #101D3A;
+  transform: rotate(-3deg);
+  margin-top: 18px;
+  margin-bottom: 18px;
+}
+
+.gs-marquee.second {
+  background: #3479ED;
+  transform: rotate(3deg);
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.gs-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: gs-scroll 25s linear infinite;
+}
+
+.gs-marquee.second .gs-marquee-track {
+  animation: gs-scroll-reverse 25s linear infinite;
+}
+
+.gs-marquee-content {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding-right: 35px;
+  white-space: nowrap;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.gs-marquee-content span:nth-child(even) {
+  font-size: 25px;
+}
+
+.gs-marquee-content span:nth-child(odd) {
+  font-size: 17px;
+}
+
+.gs-marquee-content i {
+  color: #C7D8FF;
+  font-style: normal;
+}
+
+@keyframes gs-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes gs-scroll-reverse {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+@media (max-width: 600px) {
+  .gs-marquee-content {
+    gap: 22px;
+    font-size: 15px;
+  }
+
+  .gs-marquee-content span:nth-child(even) {
+    font-size: 19px;
+  }
+
+  .gs-marquee-content span:nth-child(odd) {
+    font-size: 14px;
+  }
+}
+</style>
+
+<div class="gs-marquee-section">
+
+  <!-- First Navy Blue Strip -->
+  <div class="gs-marquee">
+    <div class="gs-marquee-track">
+      <div class="gs-marquee-content">
+        <span>DESIGN</span><i>✦</i>
+        <span>DIGITAL</span><i>✦</i>
+        <span>CREATIVITY</span><i>✦</i>
+        <span>INNOVATION</span><i>✦</i>
+        <span>TECHNOLOGY</span><i>✦</i>
+      </div>
+      <div class="gs-marquee-content" aria-hidden="true">
+        <span>DESIGN</span><i>✦</i>
+        <span>DIGITAL</span><i>✦</i>
+        <span>CREATIVITY</span><i>✦</i>
+        <span>INNOVATION</span><i>✦</i>
+        <span>TECHNOLOGY</span><i>✦</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Second Blue Strip -->
+  <div class="gs-marquee second">
+    <div class="gs-marquee-track">
+      <div class="gs-marquee-content">
+        <span>WEBSITE</span><i>✦</i>
+        <span>ONLINE SERVICES</span><i>✦</i>
+        <span>WEB SOLUTIONS</span><i>✦</i>
+        <span>TYPING</span><i>✦</i>
+        <span>BUSINESS</span><i>✦</i>
+      </div>
+      <div class="gs-marquee-content" aria-hidden="true">
+        <span>WEBSITE</span><i>✦</i>
+        <span>ONLINE SERVICES</span><i>✦</i>
+        <span>WEB SOLUTIONS</span><i>✦</i>
+        <span>TYPING</span><i>✦</i>
+        <span>BUSINESS</span><i>✦</i>
+      </div>
+    </div>
+  </div>
+
+</div>
+
 </body>
 </html>
