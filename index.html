@@ -1,40 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="google-site-verification" content="6sCotJz9kejwWRKZ50zwC7IzQcnog2QIOMaT5euyLpY" />
+<head>
+    <meta name="google-site-verification" content="6sCotJz9kejwWRKZ50zwC7IzQcnog2QIOMaT5euyLpY" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GS DIGITAL</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'...  
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23090D16'/%3E%3Ctext x='30' y='38' text-anchor='middle' font-family='sans-serif' font-size='24' font-weight='bold' fill='%230EA5E9'%3EGS%3C/text%3E%3C/svg%3E">
     <meta name="description" content="GS Digital by Govind Sisodiya. Website development, online services, form filling assistance, Hindi and English typing services.">
-
-<meta name="author" content="GS Digital - Govind Sisodiya">
-
-<link rel="canonical" href="https://gs digital/gs-digital-solutions/">
-    <!-- Google Fonts -->
+    <meta name="author" content="GS Digital - Govind Sisodiya">
+    
+    <!-- Google Fonts (Inter, Orbitron, Rajdhani, Playfair Display) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
+    
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cloudflare.com">
-
+    
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-
         body {
             font-family: 'Inter', sans-serif;
             background-color: #f8f7fc;
             /* Subtle Grid Background */
-            background-image: 
-                linear-gradient(to right, rgba(110, 58, 255, 0.05) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(110, 58, 255, 0.05) 1px, transparent 1px);
+            background-image: linear-gradient(to right, rgba(110, 58, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(110, 58, 255, 0.05) 1px, transparent 1px);
             background-size: 40px 40px;
             color: #1a1a1a;
             overflow-x: hidden;
             position: relative;
         }
-
         /* Watermark Background Text */
         .bg-watermark {
             position: fixed;
@@ -48,15 +47,14 @@
             pointer-events: none;
             user-select: none;
             letter-spacing: -2px;
+            white-space: nowrap;
         }
-
         .container {
             max-width: 480px; /* Mobile-first layout */
             margin: 0 auto;
             padding: 20px;
             position: relative;
         }
-
         /* Navbar */
         .navbar {
             background: #ffffff;
@@ -68,7 +66,6 @@
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
             margin-bottom: 24px;
         }
-
         /* नया एनिमेटेड साइबर लोगो CSS */
         .gs-cyber-logo {
             display: inline-flex;
@@ -80,7 +77,6 @@
             cursor: pointer;
             user-select: none;
         }
-
         .gs-morph-box {
             width: 44px;
             height: 44px;
@@ -89,74 +85,51 @@
             justify-content: center;
             position: relative;
         }
-
         .master-spin {
             transform-origin: 30px 30px;
             animation: doubleSpin 7s cubic-bezier(0.25, 1, 0.5, 1) infinite;
         }
-
         @keyframes doubleSpin {
-            0%, 22%   { transform: rotate(0deg); }
-            48%       { transform: rotate(360deg); }
-            68%       { transform: rotate(540deg); }
+            0%, 22% { transform: rotate(0deg); }
+            48% { transform: rotate(360deg); }
+            68% { transform: rotate(540deg); }
             85%, 100% { transform: rotate(720deg); }
         }
-
         .sh-part {
             transform-origin: 30px 30px;
             animation: violentShatter 7s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
         }
-
         @keyframes violentShatter {
-            0%, 20% {
-                transform: translate(0px, 0px) rotate(0deg) scale(1);
-                opacity: 1;
-            }
-            40% {
-                transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(0.55);
-                opacity: 0.9;
-            }
-            55% {
-                transform: translate(calc(var(--x) * 1.4), calc(var(--y) * 1.4)) rotate(calc(var(--r) * 1.5)) scale(0.15);
-                opacity: 0;
-            }
-            66% {
-                transform: translate(calc(var(--x) * -1.2), calc(var(--y) * -1.2)) rotate(calc(var(--r) * -1)) scale(0.25);
-                opacity: 0;
-            }
-            84%, 100% {
-                transform: translate(0px, 0px) rotate(0deg) scale(1);
-                opacity: 1;
-            }
+            0%, 20% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
+            40% { transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(0.55); opacity: 0.9; }
+            55% { transform: translate(calc(var(--x) * 1.4), calc(var(--y) * 1.4)) rotate(calc(var(--r) * 1.5)) scale(0.15); opacity: 0; }
+            66% { transform: translate(calc(var(--x) * -1.2), calc(var(--y) * -1.2)) rotate(calc(var(--r) * -1)) scale(0.25); opacity: 0; }
+            84%, 100% { transform: translate(0px, 0px) rotate(0deg) scale(1); opacity: 1; }
         }
-
         .s1 { --x: -18px; --y: -18px; --r: -180deg; animation-delay: 0.00s; }
-        .s2 { --x:   0px; --y: -24px; --r:  140deg; animation-delay: 0.04s; }
-        .s3 { --x:  18px; --y: -18px; --r:  180deg; animation-delay: 0.08s; }
-        .s4 { --x:  24px; --y:   0px; --r: -140deg; animation-delay: 0.05s; }
-        .s5 { --x:  18px; --y:  18px; --r:  180deg; animation-delay: 0.09s; }
-        .s6 { --x:   0px; --y:  24px; --r: -140deg; animation-delay: 0.03s; }
-        .s7 { --x: -18px; --y:  18px; --r: -180deg; animation-delay: 0.07s; }
-        .s8 { --x: -24px; --y:   0px; --r:  140deg; animation-delay: 0.06s; }
-
+        .s2 { --x: 0px; --y: -24px; --r: 140deg; animation-delay: 0.04s; }
+        .s3 { --x: 18px; --y: -18px; --r: 180deg; animation-delay: 0.08s; }
+        .s4 { --x: 24px; --y: 0px; --r: -140deg; animation-delay: 0.05s; }
+        .s5 { --x: 18px; --y: 18px; --r: 180deg; animation-delay: 0.09s; }
+        .s6 { --x: 0px; --y: 24px; --r: -140deg; animation-delay: 0.03s; }
+        .s7 { --x: -18px; --y: 18px; --r: -180deg; animation-delay: 0.07s; }
+        .s8 { --x: -24px; --y: 0px; --r: 140deg; animation-delay: 0.06s; }
+        
         .center-gs {
             transform-origin: 30px 30px;
             animation: coreSnap 7s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
         }
-
         @keyframes coreSnap {
-            0%, 22%   { transform: scale(1) rotate(0deg); opacity: 1; }
-            46%       { transform: scale(0.25) rotate(-180deg); opacity: 0.1; }
-            64%       { transform: scale(0.15) rotate(-360deg); opacity: 0; }
+            0%, 22% { transform: scale(1) rotate(0deg); opacity: 1; }
+            46% { transform: scale(0.25) rotate(-180deg); opacity: 0.1; }
+            64% { transform: scale(0.15) rotate(-360deg); opacity: 0; }
             84%, 100% { transform: scale(1) rotate(-720deg); opacity: 1; }
         }
-
         .gs-brand-labels {
             display: flex;
             flex-direction: column;
             line-height: 1.05;
         }
-
         .gs-brand-name {
             font-family: 'Orbitron', sans-serif;
             font-size: 18px;
@@ -165,13 +138,11 @@
             letter-spacing: 0.5px;
             text-transform: lowercase;
         }
-
         .gs-brand-name span {
             background: linear-gradient(135deg, #0284C7, #2563EB, #4F46E5);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-
         .gs-brand-sub {
             font-family: 'Rajdhani', sans-serif;
             font-size: 10px;
@@ -181,7 +152,6 @@
             text-transform: lowercase;
             margin-top: 2px;
         }
-
         .menu-btn {
             background: none;
             border: none;
@@ -191,14 +161,12 @@
             gap: 5px;
             padding: 5px;
         }
-
         .menu-btn span {
             width: 24px;
             height: 2px;
             background-color: #1e293b;
             border-radius: 2px;
         }
-
         /* Trust Badge */
         .trust-badge {
             display: inline-flex;
@@ -213,17 +181,14 @@
             color: #334155;
             margin-bottom: 28px;
         }
-
         .stars {
             color: #f59e0b;
             letter-spacing: 1px;
         }
-
         .verified-icon {
             color: #10b981;
             font-size: 14px;
         }
-
         /* Hero Section */
         .hero-title {
             font-family: 'Playfair Display', serif;
@@ -234,18 +199,15 @@
             margin-bottom: 20px;
             letter-spacing: -0.5px;
         }
-
         .gradient-text {
             background: linear-gradient(90deg, #4f46e5, #9333ea);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-
         .underline-word {
             position: relative;
             display: inline-block;
         }
-
         .underline-word::after {
             content: '';
             position: absolute;
@@ -257,7 +219,6 @@
             border-radius: 10px;
             opacity: 0.6;
         }
-
         .hero-subtitle {
             font-size: 15px;
             line-height: 1.6;
@@ -265,7 +226,6 @@
             margin-bottom: 32px;
             font-weight: 400;
         }
-
         /* CTA Buttons */
         .cta-group {
             display: flex;
@@ -274,7 +234,6 @@
             gap: 14px;
             margin-bottom: 45px;
         }
-
         .btn-primary {
             background: #6d28d9;
             color: #ffffff;
@@ -289,11 +248,9 @@
             box-shadow: 0 10px 25px rgba(109, 40, 217, 0.25);
             transition: transform 0.2s ease;
         }
-
         .btn-primary:hover {
             transform: translateY(-2px);
         }
-
         .btn-secondary {
             background: #ffffff;
             color: #1e293b;
@@ -305,11 +262,9 @@
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
             transition: transform 0.2s ease;
         }
-
         .btn-secondary:hover {
             transform: translateY(-2px);
         }
-
         /* Showcase Card */
         .showcase-card {
             background: #ffffff;
@@ -318,24 +273,20 @@
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
             margin-bottom: 40px;
         }
-
         .slider-indicators {
             display: flex;
             gap: 8px;
             margin-bottom: 14px;
         }
-
         .indicator {
             height: 4px;
             flex: 1;
             background: #e2e8f0;
             border-radius: 4px;
         }
-
         .indicator.active {
             background: #6d28d9;
         }
-
         .card-image-wrapper {
             width: 100%;
             height: 220px;
@@ -344,13 +295,11 @@
             margin-bottom: 18px;
             background: #e2e8f0;
         }
-
         .card-image-wrapper img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
-
         .card-tag {
             font-size: 11px;
             font-weight: 700;
@@ -359,57 +308,54 @@
             text-transform: uppercase;
             margin-bottom: 6px;
         }
-
         .card-title {
             font-size: 18px;
             font-weight: 700;
             color: #0f172a;
             margin-bottom: 6px;
         }
-
         .card-desc {
             font-size: 14px;
             color: #64748b;
         }
-
-        /* Floating Action Buttons */
+        /* Floating Action Buttons (Call, WhatsApp, Email) */
         .floating-buttons {
             position: fixed;
             bottom: 24px;
             right: 24px;
             display: flex;
             flex-direction: column;
-            gap: 14px;
-            z-index: 100;
+            gap: 12px;
+            z-index: 9999;
         }
-
         .fab-btn {
-            width: 54px;
-            height: 54px;
+            width: 52px;
+            height: 52px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #8b5cf6, #6d28d9);
             color: white;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 22px;
+            font-size: 20px;
             text-decoration: none;
-            box-shadow: 0 10px 25px rgba(109, 40, 217, 0.35);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
             transition: transform 0.2s;
         }
-
         .fab-btn:hover {
-            transform: scale(1.08);
+            transform: scale(1.1);
         }
+        .fab-call { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+        .fab-whatsapp { background: linear-gradient(135deg, #22c55e, #15803d); font-size: 24px; }
+        .fab-mail { background: linear-gradient(135deg, #ef4444, #b91c1c); }
 
         /* Marquee Strips CSS */
         .gs-marquee-section {
             width: 100%;
             overflow: hidden;
             padding: 25px 0;
-            background: #fff;
+            background: transparent;
         }
-
         .gs-marquee {
             width: 110%;
             margin-left: -5%;
@@ -420,24 +366,20 @@
             margin-top: 18px;
             margin-bottom: 18px;
         }
-
         .gs-marquee.second {
             background: #3479ED;
             transform: rotate(3deg);
             margin-top: 30px;
             margin-bottom: 30px;
         }
-
         .gs-marquee-track {
             display: flex;
             width: max-content;
             animation: gs-scroll 25s linear infinite;
         }
-
         .gs-marquee.second .gs-marquee-track {
             animation: gs-scroll-reverse 25s linear infinite;
         }
-
         .gs-marquee-content {
             display: flex;
             align-items: center;
@@ -445,105 +387,46 @@
             padding-right: 35px;
             white-space: nowrap;
             color: #fff;
-            font-family: Arial, sans-serif;
+            font-family: 'Inter', sans-serif;
             font-size: 20px;
             font-weight: 700;
             letter-spacing: 2px;
             text-transform: uppercase;
         }
-
-        .gs-marquee-content span:nth-child(even) {
-            font-size: 25px;
-        }
-
-        .gs-marquee-content span:nth-child(odd) {
-            font-size: 17px;
-        }
-
-        .gs-marquee-content i {
-            color: #C7D8FF;
-            font-style: normal;
-        }
-
+        .gs-marquee-content span:nth-child(even) { font-size: 25px; }
+        .gs-marquee-content span:nth-child(odd) { font-size: 17px; }
+        .gs-marquee-content i { color: #C7D8FF; font-style: normal; }
+        
         @keyframes gs-scroll {
             from { transform: translateX(0); }
             to { transform: translateX(-50%); }
         }
-
         @keyframes gs-scroll-reverse {
             from { transform: translateX(-50%); }
             to { transform: translateX(0); }
         }
-
         @media (max-width: 600px) {
-            .gs-marquee-content {
-                gap: 22px;
-                font-size: 15px;
-            }
-            .gs-marquee-content span:nth-child(even) {
-                font-size: 19px;
-            }
-            .gs-marquee-content span:nth-child(odd) {
-                font-size: 14px;
-            }
+            .gs-marquee-content { gap: 22px; font-size: 15px; }
+            .gs-marquee-content span:nth-child(even) { font-size: 19px; }
+            .gs-marquee-content span:nth-child(odd) { font-size: 14px; }
         }
-
         /* Responsive adjustments for larger screens */
         @media (min-width: 768px) {
-            .container {
-                max-width: 900px;
-                padding: 40px;
-            }
-            .hero-title {
-                font-size: 64px;
-            }
-            .cta-group {
-                flex-direction: row;
-            }
+            .container { max-width: 900px; padding: 40px; }
+            .hero-title { font-size: 64px; }
+            .cta-group { flex-direction: row; }
         }
-        
-.gs-floating-buttons {
-  position: fixed;
-  right: 18px;
-  bottom: 25px;
-  z-index: 9999;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-.gs-float-btn {
-  width: 55px;
-  height: 55px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  text-decoration: none;
-  font-size: 25px;
-  box-shadow: 0 5px 18px #0003;
-  border: 2px solid #ffffff55;
-}
- <a href="tel:+917247648515">Call</a>
-
-<a href="https://wa.me/917247648515" target="_blank">
-  WhatsApp
-</a>
-
-<a href="mailto:gs9364863@gmail.com">Gmail</a>
     </style>
 </head>
 <body>
-
     <div class="bg-watermark">GS DIGITAL</div>
-
     <div class="container">
         <!-- Top Navigation -->
         <header class="navbar">
             <!-- नया एनिमेटेड साइबर लोगो -->
             <a href="#" class="gs-cyber-logo">
                 <div class="gs-morph-box">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="44" height="44" overflow="visible">
+                    <svg xmlns="http://w3.org" viewBox="0 0 60 60" width="44" height="44" overflow="visible">
                         <defs>
                             <linearGradient id="bladeBlue" x1="0%" y1="0%" x2="100%" y2="100%">
                                 <stop offset="0%" stop-color="#0EA5E9" />
@@ -554,7 +437,6 @@
                                 <stop offset="100%" stop-color="#090D16" />
                             </linearGradient>
                         </defs>
-
                         <g class="master-spin">
                             <polygon class="sh-part s1" points="14,8 26,8 22,15 15,15 15,22 8,26 8,14" fill="url(#bladeBlue)" />
                             <polygon class="sh-part s2" points="27,8 33,8 35,14 25,14" fill="#0EA5E9" />
@@ -564,7 +446,6 @@
                             <polygon class="sh-part s6" points="33,52 27,52 25,46 35,46" fill="#0F172A" />
                             <polygon class="sh-part s7" points="26,52 14,52 8,46 8,34 15,38 15,45 22,45" fill="url(#bladeDark)" />
                             <polygon class="sh-part s8" points="8,33 8,27 14,25 14,35" fill="#0284C7" />
-
                             <g class="center-gs">
                                 <polygon points="18,15 42,15 45,18 45,42 42,45 18,45 15,42 15,18" fill="#FFFFFF" />
                                 <text x="30" y="35.5" text-anchor="middle" font-family="'Orbitron', sans-serif" font-size="16.5" font-weight="900" fill="#090D16" letter-spacing="0.5">gs</text>
@@ -572,13 +453,11 @@
                         </g>
                     </svg>
                 </div>
-
                 <div class="gs-brand-labels">
                     <div class="gs-brand-name">gs <span>digital</span></div>
                     <div class="gs-brand-sub">dgl solutions</div>
                 </div>
             </a>
-
             <button class="menu-btn" aria-label="Menu">
                 <span></span>
                 <span></span>
@@ -601,11 +480,10 @@
                 Crafting <span class="gradient-text">Digital</span><br>
                 Through <span class="underline-word">Design</span>
             </h2>
-
             <p class="hero-subtitle">
                 Empowering brands with innovative digital solutions, modern web development, and creative design strategies.
             </p>
-
+            
             <!-- Buttons -->
             <div class="cta-group">
                 <a href="#work" class="btn-primary">
@@ -617,7 +495,7 @@
             </div>
 
             <!-- Showcase Card -->
-            <div class="showcase-card">
+            <div class="showcase-card" id="work">
                 <div class="slider-indicators">
                     <div class="indicator active"></div>
                     <div class="indicator"></div>
@@ -634,16 +512,20 @@
         </main>
     </div>
 
-    <!-- Floating Chat & WhatsApp Icons -->
-    <div class="floating-buttons">
-        <a href="#chat" class="fab-btn" aria-label="Chat">
-            <i class="fa-regular fa-comment-dots"></i>
+    <!-- Floating Call, WhatsApp & Gmail Icons -->
+    <div class="floating-buttons" id="contact">
+        <a href="tel:+917247648515" class="fab-btn fab-call" aria-label="Call">
+            <i class="fa-solid fa-phone"></i>
         </a>
-        <a href="https://wa.me" target="_blank" class="fab-btn" aria-label="WhatsApp">
+        <a href="https://wa.me" target="_blank" class="fab-btn fab-whatsapp" aria-label="WhatsApp">
             <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="mailto:gs9364863@gmail.com" class="fab-btn fab-mail" aria-label="Gmail">
+            <i class="fa-solid fa-envelope"></i>
         </a>
     </div>
 
+    <!-- Marquee Strips -->
     <div class="gs-marquee-section">
         <!-- First Navy Blue Strip -->
         <div class="gs-marquee">
@@ -664,31 +546,25 @@
                 </div>
             </div>
         </div>
-
         <!-- Second Blue Strip -->
-        
-<div class="gs-marquee second">
-    <div class="gs-marquee-track">
-
-        <div class="gs-marquee-content">
-            <span>WEBSITE</span><i>✦</i>
-            <span>ONLINE SERVICES</span><i>✦</i>
-            <span>WEB SOLUTIONS</span><i>✦</i>
-            <span>TYPING</span><i>✦</i>
-            <span>BUSINESS</span><i>✦</i>
+        <div class="gs-marquee second">
+            <div class="gs-marquee-track">
+                <div class="gs-marquee-content">
+                    <span>WEBSITE</span><i>✦</i>
+                    <span>ONLINE SERVICES</span><i>✦</i>
+                    <span>WEB SOLUTIONS</span><i>✦</i>
+                    <span>TYPING</span><i>✦</i>
+                    <span>BUSINESS</span><i>✦</i>
+                </div>
+                <div class="gs-marquee-content" aria-hidden="true">
+                    <span>WEBSITE</span><i>✦</i>
+                    <span>ONLINE SERVICES</span><i>✦</i>
+                    <span>WEB SOLUTIONS</span><i>✦</i>
+                    <span>TYPING</span><i>✦</i>
+                    <span>BUSINESS</span><i>✦</i>
+                </div>
+            </div>
         </div>
-
-        <div class="gs-marquee-content" aria-hidden="true">
-            <span>WEBSITE</span><i>✦</i>
-            <span>ONLINE SERVICES</span><i>✦</i>
-            <span>WEB SOLUTIONS</span><i>✦</i>
-            <span>TYPING</span><i>✦</i>
-            <span>BUSINESS</span><i>✦</i>
-        </div>
-
     </div>
-</div>
-</div>
-
 </body>
 </html>
