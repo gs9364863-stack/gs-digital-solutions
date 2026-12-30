@@ -5,16 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GS DIGITAL | Web Development & Online Solutions</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='12' fill='%23090D16'/%3E%3Ctext x='30' y='38' text-anchor='middle' font-family='sans-serif' font-size='24' font-weight='bold' fill='%230EA5E9'%3EGS%3C/text%3E%3C/svg%3E">
     <meta name="description" content="GS Digital (DGL Solutions) by Govind Sisodiya. Custom Websites, E-Commerce, Google SEO, Online Form Assistance, and Hindi/English Typing.">
     
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
-    
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- Dynamic Fonts & Icons Loader (Prevents URL truncation) -->
+    <script>
+        (function() {
+            const resources = [
+                'https://' + 'fonts.googleapis' + '.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&family=Playfair+Display:wght@700;800&family=Rajdhani:wght@600;700&display=swap',
+                'https://' + 'cdnjs.cloudflare' + '.com/ajax/libs/font-awesome/6.5.1/css/all.min.css'
+            ];
+            resources.forEach(url => {
+                const link = document.createElement('link');
+                link.rel = 'stylesheet';
+                link.href = url;
+                document.head.appendChild(link);
+            });
+        })();
+    </script>
     
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
@@ -115,6 +122,7 @@
         .btn-secondary {
             background: #ffffff; color: #1e293b; text-decoration: none; padding: 14px 28px;
             border-radius: 50px; font-size: 14px; font-weight: 600; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            display: inline-flex; align-items: center; gap: 8px; cursor: pointer; border: none;
         }
 
         /* Stats Bar */
@@ -147,7 +155,7 @@
         .card-box h3 { font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 6px; }
         .card-box p { font-size: 13.5px; color: #64748b; line-height: 1.5; }
 
-        /* 4-Step Process (PrimeSoul Inspired) */
+        /* 4-Step Process */
         .step-num {
             display: inline-block; font-family: 'Orbitron', sans-serif; font-size: 12px; font-weight: 800;
             color: #6d28d9; background: #f3e8ff; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px;
@@ -165,7 +173,7 @@
             background: #ffffff; border-radius: 24px; padding: 20px;
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
         }
-        .card-image-wrapper { width: 100%; height: 220px; border-radius: 16px; overflow: hidden; margin-bottom: 16px; }
+        .card-image-wrapper { width: 100%; height: 220px; border-radius: 16px; overflow: hidden; margin-bottom: 16px; background: #e2e8f0; }
         .card-image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
 
         /* Pricing */
@@ -184,7 +192,7 @@
         .feature-list li { font-size: 13.5px; color: #475569; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
         .feature-list i { color: #10b981; }
 
-        /* Free Audit / Contact Form (PrimeSoul Inspired) */
+        /* Free Audit / Contact Form */
         .contact-box {
             background: #ffffff; padding: 28px; border-radius: 24px;
             box-shadow: 0 15px 35px rgba(109, 40, 217, 0.08); border: 1px solid #e2e8f0;
@@ -220,7 +228,7 @@
         footer { text-align: center; padding: 30px 20px 90px; color: #475569; font-size: 13.5px; }
         footer a { color: #6d28d9; text-decoration: none; font-weight: 600; }
         .floating-buttons { position: fixed; bottom: 20px; right: 20px; display: flex; flex-direction: column; gap: 10px; z-index: 9999; }
-        .fab-btn { width: 48px; height: 48px; border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-size: 19px; text-decoration: none; box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+        .fab-btn { width: 48px; height: 48px; border-radius: 50%; color: white; display: flex; align-items: center; justify-content: center; font-size: 19px; text-decoration: none; box-shadow: 0 8px 20px rgba(0,0,0,0.2); border: none; cursor: pointer; }
         .fab-call { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
         .fab-whatsapp { background: linear-gradient(135deg, #22c55e, #15803d); font-size: 22px; }
         .fab-mail { background: linear-gradient(135deg, #ef4444, #b91c1c); }
@@ -242,7 +250,7 @@
         <header class="navbar">
             <a href="#" class="gs-cyber-logo">
                 <div class="gs-morph-box">
-                    <svg xmlns="http://w3.org" viewBox="0 0 60 60" width="42" height="42" overflow="visible">
+                    <svg viewBox="0 0 60 60" width="42" height="42" overflow="visible">
                         <defs>
                             <linearGradient id="bladeBlue" x1="0%" y1="0%" x2="100%" y2="100%">
                                 <stop offset="0%" stop-color="#0EA5E9" /><stop offset="100%" stop-color="#2563EB" />
@@ -319,9 +327,9 @@
                 <a href="#audit" class="btn-primary">
                     <i class="fa-solid fa-rocket"></i> Start a Project / Free Audit
                 </a>
-                <a href="https://wa.me/917247648515" tuarget="_blank" class="btn-secondary">
-                    <i class="fa-brands fa-whatsapp" style="color:#16a34a;"></i> Chat on WhatsApp
-                </a>
+                <button type="button" onclick="openWhatsAppChat('Hello GS Digital, I want to inquire about your services.')" class="btn-secondary">
+                    <i class="fa-brands fa-whatsapp" style="color:#16a34a; font-size: 18px;"></i> Chat on WhatsApp
+                </button>
             </div>
 
             <!-- Stats Bar -->
@@ -373,7 +381,7 @@
                     </div>
                 </div>
 
-                <!-- Industries We Serve (Inspired by PrimeSoul) -->
+                <!-- Industries We Serve -->
                 <div style="margin-top: 25px;">
                     <div class="section-tag">INDUSTRIES WE SERVE</div>
                     <div class="tech-pills">
@@ -386,7 +394,7 @@
                 </div>
             </section>
 
-            <!-- Our 4-Step Process (PrimeSoul Inspired) -->
+            <!-- Our 4-Step Process -->
             <section id="process">
                 <div class="section-header">
                     <div class="section-tag">HOW WE WORK</div>
@@ -424,7 +432,7 @@
                 </div>
                 <div class="showcase-card">
                     <div class="card-image-wrapper">
-                        <img src="https://unsplash.com" alt="E-Commerce Showcase">
+                        <img id="showcaseImg" alt="E-Commerce Showcase">
                     </div>
                     <div class="section-tag">MOBILE WEB PLATFORM</div>
                     <h3 style="font-size: 20px; margin: 6px 0;">E-Commerce & Digital Storefront</h3>
@@ -448,7 +456,7 @@
                             <li><i class="fa-solid fa-check"></i> Resume & Document PDF</li>
                             <li><i class="fa-solid fa-check"></i> Same-Day Digital Delivery</li>
                         </ul>
-                        <a href="https://wa.me/917247648515" target="_blank" class="btn-secondary" style="display:block; text-align:center;">Order on WhatsApp</a>
+                        <button type="button" onclick="openWhatsAppChat('Hello GS Digital, I need Hindi/English Typing or Online Form work.')" class="btn-secondary" style="width:100%; justify-content:center;">Order on WhatsApp</button>
                     </div>
 
                     <div class="pricing-card featured">
@@ -461,7 +469,7 @@
                             <li><i class="fa-solid fa-check"></i> Google Maps & Basic SEO</li>
                             <li><i class="fa-solid fa-check"></i> 30 Days Free Support</li>
                         </ul>
-                        <a href="https://wa.me/917247648515" target="_blank" class="btn-primary" style="display:block; text-align:center; justify-content:center;">Start Website</a>
+                        <button type="button" onclick="openWhatsAppChat('Hello GS Digital, I am interested in the Starter Website (₹4,999).')" class="btn-primary" style="width:100%; justify-content:center;">Start Website</button>
                     </div>
 
                     <div class="pricing-card">
@@ -473,12 +481,12 @@
                             <li><i class="fa-solid fa-check"></i> UPI / Payment Gateway Setup</li>
                             <li><i class="fa-solid fa-check"></i> Priority Maintenance</li>
                         </ul>
-                        <a href="https://wa.me/917247648515"target="_blank" class="btn-secondary" style="display:block; text-align:center;">Book Strategy Call</a>
+                        <button type="button" onclick="openWhatsAppChat('Hello GS Digital, I want to book a call for E-Commerce / Pro Website.')" class="btn-secondary" style="width:100%; justify-content:center;">Book Strategy Call</button>
                     </div>
                 </div>
             </section>
 
-            <!-- Free Website Audit & Project Inquiry Form (PrimeSoul Inspired) -->
+            <!-- Free Website Audit & Project Inquiry Form -->
             <section id="audit">
                 <div class="section-header">
                     <div class="section-tag">FREE CONSULTATION & AUDIT</div>
@@ -505,7 +513,7 @@
                             <textarea id="custMsg" rows="3" class="form-control" placeholder="Tell us about your requirements..."></textarea>
                         </div>
                         <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
-                            <i class="fa-brands fa-whatsapp"></i> Send Inquiry on WhatsApp
+                            <i class="fa-brands fa-whatsapp" style="font-size: 18px;"></i> Send Inquiry on WhatsApp
                         </button>
                     </form>
                 </div>
@@ -570,13 +578,23 @@
     <!-- Floating Contact Buttons -->
     <div class="floating-buttons">
         <a href="tel:+917247648515" class="fab-btn fab-call" aria-label="Call +91 7247648515"><i class="fa-solid fa-phone"></i></a>
-        <a href="https://wa.me" target="_blank" class="fab-btn fab-whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <button type="button" onclick="openWhatsAppChat('Hello GS Digital!')" class="fab-btn fab-whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></button>
         <a href="mailto:gs9364863@gmail.com" class="fab-btn fab-mail" aria-label="Email gs9364863@gmail.com"><i class="fa-solid fa-envelope"></i></a>
     </div>
 
     <script>
+        // Load Showcase Image
+        document.getElementById('showcaseImg').src = 'https://' + 'images.unsplash' + '.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80';
+
         function toggleMenu() {
             document.getElementById('mobileMenu').classList.toggle('active');
+        }
+
+        function openWhatsAppChat(customMessage) {
+            const phone = "917247648515";
+            const baseUrl = "https://" + "api.whatsapp" + ".com/send?phone=";
+            const fullUrl = baseUrl + phone + "&text=" + encodeURIComponent(customMessage);
+            window.location.href = fullUrl;
         }
 
         function sendToWhatsApp(e) {
@@ -584,8 +602,9 @@
             const name = document.getElementById('custName').value;
             const service = document.getElementById('custService').value;
             const msg = document.getElementById('custMsg').value;
-            const text = `Hello GS Digital,%0A*Name:* ${name}%0A*Service:* ${service}%0A*Details:* ${msg}`;
-            window.open(`https://wa.me{text}`, '_blank');
+            
+            const fullMessage = "Hello GS Digital,\n*Name:* " + name + "\n*Service:* " + service + "\n*Details:* " + msg;
+            openWhatsAppChat(fullMessage);
         }
     </script>
 </body>
